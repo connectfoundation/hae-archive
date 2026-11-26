@@ -857,7 +857,7 @@
         }
       }
     },
-    "githubUrl": "https://github.com/aihae2026/aihae_final03",
+    "githubUrl": "https://github.com/aihae2026/life-library",
     "id": "aihae_final03",
     "institution": "재단법인 사랑의장기기증운동본부",
     "institutionUrl": "https://www.donor.or.kr/",
@@ -912,7 +912,8 @@
     "sourceRow": 8,
     "videoUrl": "https://www.youtube.com/watch?v=YwoGWs-G1-4",
     "year": 2026,
-    "presentationVideoUrl": "https://www.youtube.com/watch?v=4Q6fEU1JFzY"
+    "presentationVideoUrl": "https://www.youtube.com/watch?v=4Q6fEU1JFzY",
+    "openSourceUrl": "https://github.com/aihae2026/life-library"
   },
   {
     "approach": "",

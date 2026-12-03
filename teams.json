@@ -1107,7 +1107,7 @@
         }
       }
     },
-    "githubUrl": "https://github.com/aihae2026/aihae_final16",
+    "githubUrl": "https://github.com/aihae2026/culture-us",
     "id": "aihae_final16",
     "institution": "사회복지법인 한국펄벅재단",
     "institutionUrl": "https://www.pearlsbuck.or.kr/",
@@ -1156,7 +1156,8 @@
     "solution": "",
     "sourceRow": 10,
     "videoUrl": "https://www.youtube.com/watch?v=1UHQKA4bLYg",
-    "year": 2026
+    "year": 2026,
+    "openSourceUrl": "https://github.com/aihae2026/culture-us"
   },
   {
     "approach": "",
@@ -1354,7 +1355,7 @@
         }
       }
     },
-    "githubUrl": "https://github.com/aihae2026/aihae_final21",
+    "githubUrl": "https://github.com/aihae2026/today-connect",
     "id": "aihae_final21",
     "institution": "연희노인복지관",
     "institutionUrl": "https://www.isyncc.or.kr/",
@@ -1413,7 +1414,8 @@
     "solution": "",
     "sourceRow": 12,
     "videoUrl": "https://www.youtube.com/watch?v=zKgbyS1vh_4",
-    "year": 2026
+    "year": 2026,
+    "openSourceUrl": "https://github.com/aihae2026/today-connect"
   },
   {
     "approach": "",
